@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T18:08:52.421899+00:00",
+  "fetched_at": "2026-12-19T21:55:39.584031+00:00",
   "source": "portodelisboa.pt",
   "count": 32,
   "errors": [],
@@ -11,8 +11,8 @@
       "terminal": "Santa Apolónia",
       "from": "Algeciras",
       "to": "Leixões",
-      "date": "2026-12-19T23:59:00",
-      "hour": "23:59",
+      "date": "2026-12-19T23:45:00",
+      "hour": "23:45",
       "pax": 0,
       "cargo": "Descarga / Carga · Porta-Contentores",
       "is_hazard": false,
@@ -70,6 +70,23 @@
       "ship_type": "Porta-Contentores",
       "flag": "Portugal",
       "imo": "9381275",
+      "source": "departures"
+    },
+    {
+      "name": "QUEEN VICTORIA",
+      "line": "James Rawes Navegação, Lda",
+      "type": "departure",
+      "terminal": "Santa Apolónia",
+      "from": "Southampton",
+      "to": "Funchal",
+      "date": "2026-12-19T17:39:00",
+      "hour": "17:39",
+      "pax": 1891,
+      "cargo": "Turismo · Cruzeiro",
+      "is_hazard": false,
+      "ship_type": "Cruzeiro",
+      "flag": "Bermudas",
+      "imo": "9320556",
       "source": "departures"
     },
     {
@@ -245,23 +262,6 @@
   ],
   "hazards": [
     {
-      "name": "ELENA",
-      "line": "Noatum Maritime Portugal, LDA",
-      "type": "hazard",
-      "terminal": "Terminal Multiusos do Poço do Bispo",
-      "from": "Liverpool",
-      "to": "Jorf Lasfar",
-      "date": "2026-12-19T17:00:00",
-      "hour": "17:00",
-      "pax": 0,
-      "cargo": "Abastecimento de Combustível · Graneleiro / Cereais",
-      "is_hazard": true,
-      "ship_type": "Graneleiro / Cereais",
-      "flag": "PT",
-      "imo": "9501215",
-      "source": "arrivals"
-    },
-    {
       "name": "STI ACTON",
       "line": "Orey Comércio e Navegação, S.A.",
       "type": "hazard",
@@ -398,6 +398,23 @@
       "source": "departures"
     },
     {
+      "name": "MONTE BRASIL",
+      "line": "Navex - Emp. Portuguesa De Navegação, S.A.",
+      "type": "hazard",
+      "terminal": "Terminal Multiusos do Poço do Bispo",
+      "from": "Leixões",
+      "to": "Caniçal",
+      "date": "2026-12-19T19:09:00",
+      "hour": "19:09",
+      "pax": 0,
+      "cargo": "Descarga / Carga · Porta-Contentores",
+      "is_hazard": true,
+      "ship_type": "Porta-Contentores",
+      "flag": "Portugal",
+      "imo": "9083055",
+      "source": "departures"
+    },
+    {
       "name": "ELENA",
       "line": "",
       "type": "hazard",
@@ -427,23 +444,6 @@
       "cargo": "Arribada (Mau Tempo) · Tanque / Químico (alto mar)",
       "is_hazard": true,
       "ship_type": "Tanque / Químico (alto mar)",
-      "flag": "",
-      "imo": "",
-      "source": "in_port"
-    },
-    {
-      "name": "MONTE BRASIL",
-      "line": "",
-      "type": "hazard",
-      "terminal": "Terminal Multiusos do Poço do Bispo",
-      "from": "",
-      "to": "",
-      "date": "2026-12-19T08:02:00",
-      "hour": "08:02",
-      "pax": 0,
-      "cargo": "Descarga / Carga · Porta-Contentores",
-      "is_hazard": true,
-      "ship_type": "Porta-Contentores",
       "flag": "",
       "imo": "",
       "source": "in_port"
