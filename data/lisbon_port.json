@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-12-21T00:15:04.335042+00:00",
+  "fetched_at": "2026-12-21T06:58:05.889653+00:00",
   "source": "portodelisboa.pt",
-  "count": 22,
+  "count": 24,
   "errors": [],
   "ships": [
     {
@@ -209,6 +209,23 @@
       "source": "departures"
     },
     {
+      "name": "FERDINANDA S",
+      "line": "Pmar - Navegação, Lda",
+      "type": "departure",
+      "terminal": "Santa Apolónia",
+      "from": "Algeciras",
+      "to": "Leixões",
+      "date": "2026-12-20T21:51:00",
+      "hour": "21:51",
+      "pax": 0,
+      "cargo": "Descarga / Carga · Porta-Contentores",
+      "is_hazard": false,
+      "ship_type": "Porta-Contentores",
+      "flag": "Portugal",
+      "imo": "9445019",
+      "source": "departures"
+    },
+    {
       "name": "REBECCA S",
       "line": "",
       "type": "transit",
@@ -361,6 +378,23 @@
       "ship_type": "Porta-Contentores",
       "flag": "Portugal",
       "imo": "9083055",
+      "source": "departures"
+    },
+    {
+      "name": "STI POPLAR",
+      "line": "AFONSO H. O'NEILL & CA LDA",
+      "type": "hazard",
+      "terminal": "Terminal Multiusos do Poço do Bispo",
+      "from": "La Coruna",
+      "to": "La Coruna",
+      "date": "2026-12-20T23:09:00",
+      "hour": "23:09",
+      "pax": 0,
+      "cargo": "Arribada (Mau Tempo) · Tanque / Químico (alto mar)",
+      "is_hazard": true,
+      "ship_type": "Tanque / Químico (alto mar)",
+      "flag": "Ilhas Marshall",
+      "imo": "9696589",
       "source": "departures"
     },
     {
