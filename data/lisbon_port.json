@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-12-24T02:17:19.662975+00:00",
+  "fetched_at": "2026-12-24T09:55:49.276405+00:00",
   "source": "portodelisboa.pt",
-  "count": 37,
+  "count": 36,
   "errors": [],
   "ships": [
     {
@@ -39,23 +39,6 @@
       "source": "arrivals"
     },
     {
-      "name": "AMALTHEA",
-      "line": "Hapag-Lloyd Portugal, Lda.",
-      "type": "arrival",
-      "terminal": "Alcântara",
-      "from": "Le Havre",
-      "to": "Tanger Med",
-      "date": "2026-12-26T22:00:00",
-      "hour": "22:00",
-      "pax": 0,
-      "cargo": "Descarga / Carga · Porta-Contentores",
-      "is_hazard": false,
-      "ship_type": "Porta-Contentores",
-      "flag": "PT",
-      "imo": "9397913",
-      "source": "arrivals"
-    },
-    {
       "name": "NAVIOS DOMINO",
       "line": "One Shipping, LDA",
       "type": "arrival",
@@ -90,23 +73,6 @@
       "source": "arrivals"
     },
     {
-      "name": "AMBIENCE",
-      "line": "GARLAND SHIPPING LDA",
-      "type": "arrival",
-      "terminal": "Santa Apolónia",
-      "from": "Leixões",
-      "to": "Almeria",
-      "date": "2026-12-24T08:00:00",
-      "hour": "08:00",
-      "pax": 0,
-      "cargo": "Turismo · Cruzeiro",
-      "is_hazard": false,
-      "ship_type": "Cruzeiro",
-      "flag": "BS",
-      "imo": "8521232",
-      "source": "arrivals"
-    },
-    {
       "name": "EA GANNET",
       "line": "Burmester & Stuve - Navegação S.A.",
       "type": "arrival",
@@ -138,23 +104,6 @@
       "ship_type": "Cruzeiro",
       "flag": "BS",
       "imo": "9172777",
-      "source": "arrivals"
-    },
-    {
-      "name": "AZURA",
-      "line": "James Rawes Navegação, Lda",
-      "type": "arrival",
-      "terminal": "Santa Apolónia",
-      "from": "Funchal",
-      "to": "Cadiz",
-      "date": "2026-12-24T04:45:00",
-      "hour": "04:45",
-      "pax": 0,
-      "cargo": "Turismo · Cruzeiro",
-      "is_hazard": false,
-      "ship_type": "Cruzeiro",
-      "flag": "BM",
-      "imo": "9424883",
       "source": "arrivals"
     },
     {
@@ -292,6 +241,40 @@
       "flag": "Malta",
       "imo": "9851189",
       "source": "departures"
+    },
+    {
+      "name": "AMBIENCE",
+      "line": "",
+      "type": "transit",
+      "terminal": "Santa Apolónia",
+      "from": "",
+      "to": "",
+      "date": "2026-12-24T07:36:00",
+      "hour": "07:36",
+      "pax": 0,
+      "cargo": "Turismo · Cruzeiro",
+      "is_hazard": false,
+      "ship_type": "Cruzeiro",
+      "flag": "",
+      "imo": "",
+      "source": "in_port"
+    },
+    {
+      "name": "AZURA",
+      "line": "",
+      "type": "transit",
+      "terminal": "Santa Apolónia",
+      "from": "",
+      "to": "",
+      "date": "2026-12-24T04:41:00",
+      "hour": "04:41",
+      "pax": 0,
+      "cargo": "Turismo · Cruzeiro",
+      "is_hazard": false,
+      "ship_type": "Cruzeiro",
+      "flag": "",
+      "imo": "",
+      "source": "in_port"
     },
     {
       "name": "X-PRESS ATLAS",
@@ -432,23 +415,6 @@
       "source": "arrivals"
     },
     {
-      "name": "MONTE BRASIL",
-      "line": "Navex - Emp. Portuguesa De Navegação, S.A.",
-      "type": "hazard",
-      "terminal": "Terminal Multiusos do Poço do Bispo",
-      "from": "Caniçal",
-      "to": "Aveiro",
-      "date": "2026-12-24T06:00:00",
-      "hour": "06:00",
-      "pax": 0,
-      "cargo": "Descarga · Porta-Contentores",
-      "is_hazard": true,
-      "ship_type": "Porta-Contentores",
-      "flag": "PT",
-      "imo": "9083055",
-      "source": "arrivals"
-    },
-    {
       "name": "OCEANIC",
       "line": "Navex - Emp. Portuguesa De Navegação, S.A.",
       "type": "hazard",
@@ -551,23 +517,6 @@
       "source": "arrivals"
     },
     {
-      "name": "CASH",
-      "line": "ATLANTIC LUSOFRETE - AFRETAMENTOS, TRANSPORTES E NAVEGAÇÃO, S.A.",
-      "type": "hazard",
-      "terminal": "Terminal Multiusos do Poço do Bispo",
-      "from": "El Ferrol",
-      "to": "Portos Desconhecidos / Alto Mar (Ao Largo)",
-      "date": "2026-12-24T10:00:00",
-      "hour": "10:00",
-      "pax": 0,
-      "cargo": "Descarga · Carga Geral",
-      "is_hazard": true,
-      "ship_type": "Carga Geral",
-      "flag": "PA",
-      "imo": "9211107",
-      "source": "arrivals"
-    },
-    {
       "name": "BUNUN YOUTH",
       "line": "Navex - Emp. Portuguesa De Navegação, S.A.",
       "type": "hazard",
@@ -617,6 +566,40 @@
       "flag": "Ilhas Marshall",
       "imo": "9696553",
       "source": "departures"
+    },
+    {
+      "name": "CASH",
+      "line": "",
+      "type": "hazard",
+      "terminal": "Terminal Multiusos do Poço do Bispo",
+      "from": "",
+      "to": "",
+      "date": "2026-12-24T08:08:00",
+      "hour": "08:08",
+      "pax": 0,
+      "cargo": "Descarga · Carga Geral",
+      "is_hazard": true,
+      "ship_type": "Carga Geral",
+      "flag": "",
+      "imo": "",
+      "source": "in_port"
+    },
+    {
+      "name": "MONTE BRASIL",
+      "line": "",
+      "type": "hazard",
+      "terminal": "Terminal Multiusos do Poço do Bispo",
+      "from": "",
+      "to": "",
+      "date": "2026-12-24T06:35:00",
+      "hour": "06:35",
+      "pax": 0,
+      "cargo": "Descarga · Porta-Contentores",
+      "is_hazard": true,
+      "ship_type": "Porta-Contentores",
+      "flag": "",
+      "imo": "",
+      "source": "in_port"
     },
     {
       "name": "FURNAS",
