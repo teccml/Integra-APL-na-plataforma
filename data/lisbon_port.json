@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-12-25T02:12:42.307494+00:00",
+  "fetched_at": "2026-12-25T09:58:18.010318+00:00",
   "source": "portodelisboa.pt",
-  "count": 38,
+  "count": 37,
   "errors": [],
   "ships": [
     {
@@ -87,23 +87,6 @@
       "ship_type": "Porta-Contentores",
       "flag": "PT",
       "imo": "9388390",
-      "source": "arrivals"
-    },
-    {
-      "name": "EA GANNET",
-      "line": "Burmester & Stuve - Navegação S.A.",
-      "type": "arrival",
-      "terminal": "Alcântara",
-      "from": "Leixões",
-      "to": "Vigo",
-      "date": "2026-12-25T07:00:00",
-      "hour": "07:00",
-      "pax": 0,
-      "cargo": "Descarga / Carga · Porta-Contentores",
-      "is_hazard": false,
-      "ship_type": "Porta-Contentores",
-      "flag": "SG",
-      "imo": "9937476",
       "source": "arrivals"
     },
     {
@@ -311,6 +294,23 @@
       "source": "departures"
     },
     {
+      "name": "EA GANNET",
+      "line": "",
+      "type": "transit",
+      "terminal": "Alcântara",
+      "from": "",
+      "to": "",
+      "date": "2026-12-25T06:24:00",
+      "hour": "06:24",
+      "pax": 0,
+      "cargo": "Descarga / Carga · Porta-Contentores",
+      "is_hazard": false,
+      "ship_type": "Porta-Contentores",
+      "flag": "",
+      "imo": "",
+      "source": "in_port"
+    },
+    {
       "name": "ATLANTICO",
       "line": "",
       "type": "transit",
@@ -363,23 +363,6 @@
     }
   ],
   "hazards": [
-    {
-      "name": "MED TUNCER",
-      "line": "Wilhelmsen Port Services Portugal, S.A.",
-      "type": "hazard",
-      "terminal": "Terminal Multiusos do Poço do Bispo",
-      "from": "Liverpool",
-      "to": "Huelva",
-      "date": "2026-12-24T05:00:00",
-      "hour": "05:00",
-      "pax": 0,
-      "cargo": "Abastecimento de Combustível · Tanque / Químico (alto mar)",
-      "is_hazard": true,
-      "ship_type": "Tanque / Químico (alto mar)",
-      "flag": "MT",
-      "imo": "9830599",
-      "source": "arrivals"
-    },
     {
       "name": "AGATH",
       "line": "ATLANTIC LUSOFRETE - AFRETAMENTOS, TRANSPORTES E NAVEGAÇÃO, S.A.",
