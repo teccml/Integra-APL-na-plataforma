@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T16:03:23.339955+00:00",
+  "fetched_at": "2026-12-26T20:01:27.945609+00:00",
   "source": "portodelisboa.pt",
   "count": 41,
   "errors": [],
@@ -585,6 +585,23 @@
       "source": "departures"
     },
     {
+      "name": "ILHA DA MADEIRA",
+      "line": "Navex - Emp. Portuguesa De Navegação, S.A.",
+      "type": "hazard",
+      "terminal": "Terminal Multiusos do Poço do Bispo",
+      "from": "Leixões",
+      "to": "Caniçal",
+      "date": "2026-12-26T15:33:00",
+      "hour": "15:33",
+      "pax": 0,
+      "cargo": "Descarga / Carga · Porta-Contentores",
+      "is_hazard": true,
+      "ship_type": "Porta-Contentores",
+      "flag": "Portugal",
+      "imo": "9202077",
+      "source": "departures"
+    },
+    {
       "name": "OCEANIC",
       "line": "",
       "type": "hazard",
@@ -648,23 +665,6 @@
       "cargo": "Descarga · Tanque / Gás Petróleo Liquefeito (LPG)",
       "is_hazard": true,
       "ship_type": "Tanque / Gás Petróleo Liquefeito (LPG)",
-      "flag": "",
-      "imo": "",
-      "source": "in_port"
-    },
-    {
-      "name": "ILHA DA MADEIRA",
-      "line": "",
-      "type": "hazard",
-      "terminal": "Terminal Multiusos do Poço do Bispo",
-      "from": "",
-      "to": "",
-      "date": "2026-12-24T12:49:00",
-      "hour": "12:49",
-      "pax": 0,
-      "cargo": "Descarga / Carga · Porta-Contentores",
-      "is_hazard": true,
-      "ship_type": "Porta-Contentores",
       "flag": "",
       "imo": "",
       "source": "in_port"
