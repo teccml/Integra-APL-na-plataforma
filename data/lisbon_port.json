@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2027-01-01T09:25:55.613999+00:00",
+  "fetched_at": "2027-01-01T17:58:42.717694+00:00",
   "source": "portodelisboa.pt",
-  "count": 32,
+  "count": 34,
   "errors": [],
   "ships": [
     {
@@ -330,23 +330,6 @@
       "source": "arrivals"
     },
     {
-      "name": "MED ADRIATIC",
-      "line": "ATLANTIC LUSOFRETE - AFRETAMENTOS, TRANSPORTES E NAVEGAÇÃO, S.A.",
-      "type": "hazard",
-      "terminal": "Terminal Multiusos do Poço do Bispo",
-      "from": "Leixões",
-      "to": "La Coruna",
-      "date": "2027-01-01T15:00:00",
-      "hour": "15:00",
-      "pax": 0,
-      "cargo": "Descarga · Tanque",
-      "is_hazard": true,
-      "ship_type": "Tanque",
-      "flag": "MT",
-      "imo": "9410662",
-      "source": "arrivals"
-    },
-    {
       "name": "BAHIA TRES",
       "line": "Navex - Emp. Portuguesa De Navegação, S.A.",
       "type": "hazard",
@@ -498,6 +481,57 @@
       "flag": "Cabo Verde",
       "imo": "9150470",
       "source": "departures"
+    },
+    {
+      "name": "AGATH",
+      "line": "ATLANTIC LUSOFRETE - AFRETAMENTOS, TRANSPORTES E NAVEGAÇÃO, S.A.",
+      "type": "hazard",
+      "terminal": "Terminal Multiusos do Poço do Bispo",
+      "from": "Rotterdam",
+      "to": "Hamburg",
+      "date": "2027-01-01T10:10:00",
+      "hour": "10:10",
+      "pax": 0,
+      "cargo": "Descarga · Navio exclusivamente equipado com tanques de carga",
+      "is_hazard": true,
+      "ship_type": "Navio exclusivamente equipado com tanques de carga",
+      "flag": "Chipre",
+      "imo": "9537642",
+      "source": "departures"
+    },
+    {
+      "name": "DENSA DENIZ",
+      "line": "PORTSHIP Unipessoal, Lda.",
+      "type": "hazard",
+      "terminal": "Terminal Multiusos do Poço do Bispo",
+      "from": "Constantza",
+      "to": "Rouen",
+      "date": "2027-01-01T11:15:00",
+      "hour": "11:15",
+      "pax": 0,
+      "cargo": "Descarga · Navio exclusivamente equipado com tanques de carga",
+      "is_hazard": true,
+      "ship_type": "Navio exclusivamente equipado com tanques de carga",
+      "flag": "Portugal",
+      "imo": "9356646",
+      "source": "departures"
+    },
+    {
+      "name": "MED ADRIATIC",
+      "line": "",
+      "type": "hazard",
+      "terminal": "Terminal Multiusos do Poço do Bispo",
+      "from": "",
+      "to": "",
+      "date": "2027-01-01T14:49:00",
+      "hour": "14:49",
+      "pax": 0,
+      "cargo": "Descarga · Tanque",
+      "is_hazard": true,
+      "ship_type": "Tanque",
+      "flag": "",
+      "imo": "",
+      "source": "in_port"
     },
     {
       "name": "MAMRY",
